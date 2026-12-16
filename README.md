@@ -2,25 +2,25 @@
 
 # Hi 👋, I'm Aryan Devra
 
-### 💻 MERN-Stack Developer | B.Tech CS Student
+### 💻 Full Stack Developer
 
 Building modern, responsive web applications with React, Node.js, Express.js, MongoDB and REST APIs.
 
 <p align="center">
-  <a href="https://aryandevra24.vercel.app">
+  <a href="https://aryandevra.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-Visit_Website-06B6D4?style=for-the-badge&logo=netlify&logoColor=white" />
   </a>
 
-  <a href="https://linkedin.com/in/aryandevra24">
+  <a href="https://linkedin.com/in/aryandevra" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
   </a>
 
-  <a href="mailto:aryandevra24@gmail.com">
+  <a href="mailto:aryandevra24@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=aryandevra24&label=Profile%20Views&color=06B6D4&style=flat" />
+<img src="https://komarev.com/ghpvc/?username=aryandevra&label=Profile%20Views&color=06B6D4&style=flat" />
 
 </div>
 
@@ -28,19 +28,19 @@ Building modern, responsive web applications with React, Node.js, Express.js, Mo
 
 # 🚀 About Me
 
-- 🎓 B.Tech Computer Science Student (2023–2027)
-- 💻 Passionate about Full-Stack Web Development
-- ⚛️ Building scalable applications with React & Node.js
-- 🔐 Experienced with JWT Authentication, REST APIs & CRUD Applications
-- 🌱 Currently improving backend architecture and deployment skills
+- 💻 Full-Stack Developer specializing in the MERN Stack
+- ⚛️ Building responsive and scalable web applications using React, Node.js and Express.js
+- 🔐 Experienced in REST APIs, JWT Authentication and MongoDB
+- 🤖 Interested in building AI-powered applications and integrating AI APIs
+- 🛠️ Focused on writing clean, maintainable code and developing real-world projects
+- 🌱 Currently exploring backend architecture, system design and cloud deployment
 - 📫 Reach me at **aryandevra24@gmail.com**
 
 ---
 
 # 🌐 Portfolio
 
-🔗 **Live Portfolio:**  
-https://aryandevra24.vercel.app
+🔗 **Live Portfolio**: https://aryandevra.vercel.app
 
 My portfolio showcases projects, technical skills, education, and contact information.
 
@@ -81,70 +81,65 @@ My portfolio showcases projects, technical skills, education, and contact inform
 ### Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,npm,postman,vite" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
 </p>
 
 ---
 
 # 📌 Featured Projects
 
+## 🎬 VideoTube
+
+A full-stack video-sharing platform inspired by YouTube, built using React, Node.js, Express.js and MongoDB.
+
+### Features
+
+- Video Uploading and Streaming
+- JWT Authentication
+- Likes, Comments and Subscriptions
+- Playlists and Watch History
+- Creator Dashboard and Analytics
+
+💻 Repository: https://github.com/aryandevra/VideoTube
+
+🌐 Live: https://videotube-24.vercel.app
+
+## 🤖 Interview Prep AI
+
+An AI-powered interview preparation platform built using React, Node.js, Express.js, MongoDB and Google Gemini API.
+
+### Features
+
+- AI-Powered Resume Analysis
+- Resume-to-Job Match Score
+- Technical and Behavioral Questions
+- Skill-Gap Assessment and Preparation Plans
+- AI Quizzes and Resume PDF Generation
+
+💻 Repository: https://github.com/aryandevra/Interview-Prep-AI
+
+🌐 Live: https://interview-prep-ai-24.vercel.app
+
 ## 📝 Blogify
 
-A full-stack blogging platform featuring:
+A full-stack blogging platform.
+
+### Features
 
 - Appwrite Backend Services
-- CRUD Operations
 - Rich Text Editor
 - Image Uploads
 - Protected Routes
-- Redux Toolkit State Management
 - Automatic Slug Generation
 
-🌐 Live: https://bloging24.netlify.app
+💻 Repository: https://github.com/aryandevra/Blogify
 
-💻 Repository: https://github.com/aryandevra24/Blog
-
----
-
-## 🤖 Agency AI
-
-A responsive AI agency landing website built using React, Vite and Tailwind CSS.
-
-### Features
-
-- Responsive Design
-- Dark / Light Theme
-- Contact Form
-- Reusable Components
-- Clean UI/UX
-
-🌐 Live: https://agency-ai24.netlify.app
-
-💻 Repository: https://github.com/aryandevra24/Agency-AI
-
----
-
-## 🌦 Weather Forecast App
-
-Weather application using the OpenWeather API.
-
-### Features
-
-- Live Weather Data
-- Search by Location
-- Dynamic UI Updates
-- Error Handling
-- Responsive Layout
-
-🌐 Live: https://weather-forecasting24.netlify.app
-
-💻 Repository: https://github.com/aryandevra24/Weather-Forecasting
+🌐 Live: https://blogify-24.vercel.app
 
 ---
 
 # 🎯 Current Focus
 
-- 🚀 Full-Stack Development
 - ⚙️ System Design
 - ☁️ Cloud Deployment
 - 📚 Data Structures & Algorithms
@@ -155,19 +150,19 @@ Weather application using the OpenWeather API.
 # 🤝 Connect With Me
 
 <p align="center">
-
-<a href="https://github.com/aryandevra24">
+&nbsp;&nbsp;
+<a href="https://github.com/aryandevra" target="_blank">
 <img src="https://skillicons.dev/icons?i=github"/>
 </a>
-
-<a href="https://linkedin.com/in/aryandevra24">
+&nbsp;&nbsp;
+<a href="https://linkedin.com/in/aryandevra" target="_blank">
 <img src="https://skillicons.dev/icons?i=linkedin"/>
 </a>
-
-<a href="mailto:aryandevra24@gmail.com">
+&nbsp;&nbsp;
+<a href="mailto:aryandevra24@gmail.com" target="_blank">
 <img src="https://skillicons.dev/icons?i=gmail"/>
 </a>
-
+&nbsp;&nbsp;
 </p>
 
 ---
