@@ -13,7 +13,7 @@ function Footer() {
 
           <div className="flex gap-6 text-xl">
             <a
-              href="https://github.com/aryandevra24"
+              href="https://github.com/aryandevra"
               target="_blank"
               rel="noopener noreferrer"
               className="text-slate-400 transition hover:text-white"
@@ -22,7 +22,7 @@ function Footer() {
             </a>
 
             <a
-              href="https://linkedin.com/in/aryandevra24"
+              href="https://linkedin.com/in/aryandevra"
               target="_blank"
               rel="noopener noreferrer"
               className="text-slate-400 transition hover:text-[#0A66C2]"

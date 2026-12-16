@@ -27,7 +27,7 @@ function Hero() {
             </h1>
 
             <h2 className="mb-6 text-2xl text-slate-400 md:text-4xl">
-              MERN Stack Developer
+              Full Stack Developer
             </h2>
 
             <p className="mb-8 max-w-xl text-lg text-slate-400">

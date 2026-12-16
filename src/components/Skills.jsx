@@ -94,12 +94,12 @@
 //     icon: "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/jsonwebtokens.svg",
 //     link: "https://jwt.io/"
 //   },
-  // {
-  //   name: "OAuth 2.0",
-  //   category: "Backend",
-  //   icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oauth/oauth-original.svg",
-  //   link: "https://oauth.net/2/"
-  // }
+// {
+//   name: "OAuth 2.0",
+//   category: "Backend",
+//   icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oauth/oauth-original.svg",
+//   link: "https://oauth.net/2/"
+// }
 
 //   // --- Database ---
 //   {

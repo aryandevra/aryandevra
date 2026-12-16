@@ -1,29 +1,29 @@
 import { FaGithub, FaExternalLinkAlt } from 'react-icons/fa';
-import blog from '../assets/blog.png';
-import agencyAI from '../assets/agency-ai.png';
-import weatherForecast from '../assets/weather-forecast.png';
+import videotube from '../assets/videotube.png';
+import interviewPrepAi from '../assets/interview-prep-ai.png';
+import blogify from '../assets/blogify.png';
 
 const projects = [
   {
+    title: 'VideoTube',
+    desc: 'A full-stack video-sharing platform with secure authentication, video management, social interactions, subscriptions, playlists and creator analytics.',
+    image: videotube,
+    github: 'https://github.com/aryandevra/VideoTube',
+    demo: 'https://videotube-24.vercel.app',
+  },
+  {
+    title: 'Interview Prep AI',
+    desc: 'An AI-powered interview preparation platform that analyzes resumes against job descriptions, help preparing with interactivve quiz and much more.',
+    image: interviewPrepAi,
+    github: 'https://github.com/aryandevra/Interview-Prep-AI',
+    demo: 'https://interview-prep-ai-24.vercel.app',
+  },
+  {
     title: 'Blogify',
     desc: 'Full-stack blogging platform with authentication, CRUD operations, image uploads, and rich-text editing using React and Appwrite.',
-    image: blog,
-    github: 'https://github.com/aryandevra24/Blog',
-    demo: 'https://bloging24.netlify.app/',
-  },
-  {
-    title: 'Agency AI Website',
-    desc: 'Modern AI agency website built with React and Tailwind CSS featuring responsive design, themes, and contact integration.',
-    image: agencyAI,
-    github: 'https://github.com/aryandevra24/Agency-AI',
-    demo: 'https://agency-ai24.netlify.app/',
-  },
-  {
-    title: 'Weather Forecast App',
-    desc: 'Real-time weather application using OpenWeather API with location search, dynamic updates, and error handling.',
-    image: weatherForecast,
-    github: 'https://github.com/aryandevra24/Weather-Forecasting',
-    demo: 'https://weather-forecasting24.netlify.app/',
+    image: blogify,
+    github: 'https://github.com/aryandevra/Blogify',
+    demo: 'https://blogify-24.vercel.app',
   },
 ];
 

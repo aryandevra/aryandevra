@@ -3,19 +3,19 @@ const education = [
     degree: 'B.Tech in Computer Science',
     institute: 'Dr. A.P.J. Abdul Kalam Technical University, Lucknow',
     year: '2023 - 2027',
-    details: 'Current GPA: 7',
+    details: 'GPA: 7',
   },
   {
     degree: 'Class 12',
     institute: 'CBSE Board',
     year: '2023',
-    details: '74%',
+    details: '72%',
   },
   {
     degree: 'Class 10',
     institute: 'CBSE Board',
     year: '2021',
-    details: '82%',
+    details: '76%',
   },
 ];
 
